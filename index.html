@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChopSpot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">ChopSpot</h2>
+        <ul class="links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="sign"><a href="sign up/signup.html">Sign up </a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <div>
+            <h1>Hungry? <span>ChopSpot</span> dey for you.</h1>
+            <p>Hot, tasty meals delivered to your door.</p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+        <img src="images/food.jpg" alt="A plate of food">
+    </section>
+    <!-- Menu section -->
+    <section class="menu" id="menu">
+        <h2>Our Menu</h2>
+        <div class="cards">
+            <!-- <div class="card">
+                <span class="badge">🔥 Popular</span>
+                <img src="images/jollof.png" alt="Jollof rice">
+                <div class="info">
+                    <h3>Jollof Rice</h3>
+                    <p>Smoky party jollof with chicken.</p>
+                    <div class="bottom">
+                        <strong>₦2,500</strong>
+                        <button aria-label="Add Jollof Rice">+</button>
+                        <button class="view-btn" onclick="showRecipe('jollof')">View Recipe</button>
+
+                    </div>
+                </div>
+            </div> -->
+            <div class="card">
+                <span class="badge">🔥 Popular</span>
+                <img src="images/jollof.png" alt="Jollof Rice">
+                <div class="info">
+                    <h3>Jollof Rice</h3>
+                    <p>Smoky party jollof with chicken.</p>
+                    <div class="bottom">
+                        <strong>₦2,500</strong>
+                        <button>+</button></div>
+                    <button class="view-btn" onclick="showRecipe('jollof')">View Recipe</button>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">⭐ Local Favourite</span>
+                <img src="images/amala.jpg" alt="Amala and ewedu">
+                <div class="info">
+                    <h3>Amala &amp; Ewedu</h3>
+                    <p>Soft amala, fresh ewedu and gbegiri.</p>
+                    <div class="bottom">
+                        <strong>₦2,000</strong>
+                        <button aria-label="Add Amala and Ewedu">+</button>
+                        <button class="view-btn" onclick="showRecipe('amala')">View Recipe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <span class="badge">🆕 New</span>
+                <img src="images/fried rice.jpg" alt="Fried rice">
+                <div class="info">
+                    <h3>Fried Rice</h3>
+                    <p>Veggie fried rice with turkey.</p>
+                    <div class="bottom">
+                        <strong>₦2,800</strong>
+                        <button aria-label="Add Fried Rice">+</button>
+                        <button class="view-btn" onclick="showRecipe('fried')">View Recipe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/pounded yam.jpg" alt="Pounded yam and egusi">
+                <div class="info">
+                    <h3>Pounded Yam &amp; Egusi</h3>
+                    <p>Smooth pounded yam with rich egusi.</p>
+                    <div class="bottom"><strong>₦3,000</strong><button>+</button></div>
+                    <button class="view-btn" onclick="showRecipe('egusi')">View Recipe</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/moi moi.jpg" alt="Moi moi">
+                <div class="info">
+                    <h3>Moi Moi</h3>
+                    <p>Soft steamed bean pudding.</p>
+                    <div class="bottom"><strong>₦800</strong><button>+</button></div>
+                    <button class="view-btn" onclick="showRecipe('moimoi')">View Recipe</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/catfish.jpg" alt="Catfish pepper soup">
+                <div class="info">
+                    <h3>Catfish Pepper Soup</h3>
+                    <p>Hot and spicy, fresh from the pot.</p>
+                    <div class="bottom"><strong>₦3,500</strong><button>+</button></div>
+                    <button class="view-btn" onclick="showRecipe('pepper')">View Recipe</button>
+                </div>
+            </div>
+            <div class="card"><img src="images/beans.jpg" alt="Beans and plantain"><div class="info">
+  <h3>Beans &amp; Plantain</h3>
+  <p>Soft, slow-simmered beans cooked fresh daily in a rich, savory seasoning blend. Wholesome and served steaming hot—perfect on its own.</p><div class="bottom"><strong>₦1,800</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('beans')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/yam.jpg" alt="Yam and egg sauce"><div class="info">
+  <h3>Yam &amp; Egg Sauce</h3><div class="bottom"><strong>₦2,000</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('yam')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/efo riro.jpg" alt="Efo riro"><div class="info">
+  <h3>Efo Riro</h3><div class="bottom"><strong>₦2,500</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('efo')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/okro.jpg" alt="Okro soup"><div class="info">
+  <h3>Okro Soup</h3><div class="bottom"><strong>₦2,200</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('okro')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/ogbono.jpg" alt="Ogbono soup"><div class="info">
+  <h3>Ogbono Soup</h3><div class="bottom"><strong>₦2,500</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('ogbono')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/ofada.jpg" alt="Ofada rice"><div class="info">
+  <h3>Ofada Rice</h3><div class="bottom"><strong>₦3,000</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('ofada')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/akara.jpg" alt="Akara"><div class="info">
+  <h3>Akara</h3><div class="bottom"><strong>₦700</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('akara')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/puff puff.png" alt="Puff puff"><div class="info">
+  <h3>Puff Puff</h3><div class="bottom"><strong>₦600</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('puffpuff')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/suya.jpg" alt="Suya"><div class="info">
+  <h3>Suya</h3><div class="bottom"><strong>₦2,000</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('suya')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/spaghetti.jpg" alt="Spaghetti jollof"><div class="info">
+  <h3>Spaghetti Jollof</h3><div class="bottom"><strong>₦1,800</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('spaghetti')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/asaro.jpg" alt="Asaro"><div class="info">
+  <h3>Asaro</h3><div class="bottom"><strong>₦1,800</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('asaro')">View Recipe</button></div></div>
+
+<div class="card"><img src="images/nkwobi.jpg" alt="Nkwobi"><div class="info">
+  <h3>Nkwobi</h3><div class="bottom"><strong>₦3,500</strong><button>+</button></div>
+  <button class="view-btn" onclick="showRecipe('nkwobi')">View Recipe</button></div></div>
+        </div>
+    </section>
+
+    <!-- Recipe pop-up cards -->
+    <dialog id="jollof" class="recipe-card">
+        <h3>Jollof Rice</h3>
+        <h4>Ingredients</h4>
+        <p>Rice, tomatoes, tatashe, scotch bonnet, onions, tomato paste, oil, stock, thyme, curry, bay leaf, salt.</p>
+        <h4>Steps</h4>
+        <ol>
+            <li>Blend the tomatoes, peppers and some onion.</li>
+            <li>Fry sliced onion and tomato paste, add the blend and fry until thick.</li>
+            <li>Add stock, seasoning and washed rice.</li>
+            <li>Cover and cook on low heat until soft.</li>
+        </ol>
+        <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+
+    <dialog id="amala" class="recipe-card">
+        <h3>Amala &amp; Ewedu</h3>
+        <h4>Ingredients</h4>
+        <p>Yam flour (elubo), water, ewedu leaves, iru, crayfish, salt.</p>
+        <h4>Steps</h4>
+        <ol>
+            <li>Boil the ewedu in a little water until soft.</li>
+            <li>Blend or whisk it, then add iru, crayfish and salt.</li>
+            <li>Boil water, lower the heat and stir in the elubo until smooth.</li>
+            <li>Add a little hot water, cover to steam, then stir again.</li>
+        </ol>
+        <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+
+    <dialog id="fried" class="recipe-card">
+        <h3>Fried Rice</h3>
+        <h4>Ingredients</h4>
+        <p>Rice, carrots, green beans, peas, sweet corn, onions, oil, stock, curry, thyme, salt.</p>
+        <h4>Steps</h4>
+        <ol>
+            <li>Parboil the rice, then cook it in stock with curry until just done.</li>
+            <li>Chop the vegetables.</li>
+            <li>Stir-fry the onions and vegetables briefly.</li>
+            <li>Mix in the rice and fry for a few minutes.</li>
+        </ol>
+        <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <dialog id="egusi" class="recipe-card">
+  <h3>Pounded Yam &amp; Egusi</h3>
+  <h4>Ingredients</h4>
+  <p>Yam, ground egusi, palm oil, pepper, onions, iru, meat, stock, ugu, salt.</p>
+  <h4>Steps</h4>
+  <ol>
+    <li>Boil the yam until soft, then pound until smooth.</li>
+    <li>Fry onions, iru and pepper in palm oil.</li>
+    <li>Add egusi, stock and meat, then simmer.</li>
+    <li>Stir in ugu and cook briefly.</li>
+  </ol>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<dialog id="moimoi" class="recipe-card">
+  <h3>Moi Moi</h3>
+  <h4>Ingredients</h4>
+  <p>Beans, pepper, onions, oil, stock, crayfish, salt.</p>
+  <h4>Steps</h4>
+  <ol>
+    <li>Soak and peel the beans.</li>
+    <li>Blend with pepper and onions.</li>
+    <li>Mix in oil, stock, crayfish and salt.</li>
+    <li>Wrap or pour into containers and steam until firm.</li>
+  </ol>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<dialog id="pepper" class="recipe-card">
+  <h3>Catfish Pepper Soup</h3>
+  <h4>Ingredients</h4>
+  <p>Catfish, pepper soup spice, scotch bonnet, onions, scent leaf, stock cube, salt.</p>
+  <h4>Steps</h4>
+  <ol>
+    <li>Clean the catfish well.</li>
+    <li>Boil water with onions, spice, pepper and seasoning.</li>
+    <li>Add the fish and simmer gently until cooked.</li>
+    <li>Add scent leaf and serve hot.</li>
+  </ol>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="beans" class="recipe-card"><h3>Beans &amp; Plantain</h3>
+  <p><b>Ingredients:</b> Beans, plantain, palm oil, pepper, onions, salt.</p>
+  <p><b>Method:</b> Boil beans till soft, add oil, pepper and onions, simmer. Fry the plantain.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="yam" class="recipe-card"><h3>Yam &amp; Egg Sauce</h3>
+  <p><b>Ingredients:</b> Yam, eggs, tomatoes, pepper, onions, oil, salt.</p>
+  <p><b>Method:</b> Boil the yam. Fry onions, tomatoes and pepper, stir in eggs.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="efo" class="recipe-card"><h3>Efo Riro</h3>
+  <p><b>Ingredients:</b> Spinach, pepper, onions, palm oil, iru, meat, stock.</p>
+  <p><b>Method:</b> Fry pepper, onions and iru, add meat and stock, then greens briefly.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="okro" class="recipe-card"><h3>Okro Soup</h3>
+  <p><b>Ingredients:</b> Okro, palm oil, pepper, crayfish, fish, stock.</p>
+  <p><b>Method:</b> Simmer stock and fish, add oil and chopped okro, cook briefly.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="ogbono" class="recipe-card"><h3>Ogbono Soup</h3>
+  <p><b>Ingredients:</b> Ogbono, palm oil, meat, stock, crayfish, greens.</p>
+  <p><b>Method:</b> Dissolve ogbono in warm oil, add stock and meat, simmer, add greens.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="ofada" class="recipe-card"><h3>Ofada Rice</h3>
+  <p><b>Ingredients:</b> Ofada rice, green peppers, iru, palm oil, onions, meat.</p>
+  <p><b>Method:</b> Boil rice. Fry blended peppers and iru in palm oil, add meat.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="akara" class="recipe-card"><h3>Akara</h3>
+  <p><b>Ingredients:</b> Beans, pepper, onions, salt, oil.</p>
+  <p><b>Method:</b> Peel and blend beans, whisk in pepper and onions, fry in scoops.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="puffpuff" class="recipe-card"><h3>Puff Puff</h3>
+  <p><b>Ingredients:</b> Flour, sugar, yeast, warm water, salt, oil.</p>
+  <p><b>Method:</b> Mix batter, let it rise, fry small balls till golden.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="suya" class="recipe-card"><h3>Suya</h3>
+  <p><b>Ingredients:</b> Beef, suya spice, oil, onions.</p>
+  <p><b>Method:</b> Slice beef thin, coat with oil and spice, grill.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="spaghetti" class="recipe-card"><h3>Spaghetti Jollof</h3>
+  <p><b>Ingredients:</b> Spaghetti, tomatoes, pepper, onions, oil, stock.</p>
+  <p><b>Method:</b> Fry the tomato blend, add stock and spaghetti, cook till soft.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="asaro" class="recipe-card"><h3>Asaro</h3>
+  <p><b>Ingredients:</b> Yam, palm oil, pepper, onions, crayfish, stock.</p>
+  <p><b>Method:</b> Cook diced yam with everything till soft, mash some of it.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<dialog id="nkwobi" class="recipe-card"><h3>Nkwobi</h3>
+  <p><b>Ingredients:</b> Cow foot, palm oil, potash, pepper, ehu, utazi.</p>
+  <p><b>Method:</b> Cook cow foot till tender. Mix oil, potash water and spices, add meat and utazi.</p>
+  <form method="dialog"><button class="btn">Close</button></form></dialog>
+    <!-- Contact and footer -->
+    <footer class="footer" id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Ogbomoso, Oyo State</p>
+        <p>📞 +234 912 9130 687</p>
+        <p>✉️ lalaiyanuolwa11@gmail.com</p>
+        <small>© 2026 ChopSpot. All rights reserved.</small>
+    </footer>
+    <script>
+        // function showRecipe(){
+        //     let jollof = document.getElementById("jollof");
+        //     let amala = document.getElementById("amala");
+        //     let fried = document.getElementById("fried")
+        //     if(recipes.style.display === "block"){
+        //     recipes.style.display = "none"
+        //     recipeBtn.textContent = "view recipe"
+        //     }else {
+        //         recipes.style.display = "block"
+        //         recipeBtn.textContent = "hide recipe"
+        //         recipes.scrollIntoView({behavior: "smooth"})
+        //     }
+        // }
+
+        function showRecipe(id) {
+
+            document.getElementById(id).showModal()
+            // let recipes = document.getElementById("recipes")
+            // recipes.style.display = "block";
+            // document.getElementById("jollof").open = false;
+            // document.getElementById("fried").open = false;
+            // document.getElementById("amala").open = false;
+            // let dish = document.getElementById(id);
+            // dish.open = true;
+            // dish.scrollIntoView({behavior : "smooth"})
+
+        }
+    </script>
+</body>
+
+</html>
